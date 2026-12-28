@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |spec|
   spec.name         = "GravityDockSigmob"
-  spec.version      = "1.0.0"
+  spec.version      = "1.0.1"
   spec.summary      = "Sigmob（WindAd）广告变现 SDK 的 GravityDock 适配模块。"
   spec.homepage     = "https://github.com/GravityInfinite/ios-dock-sigmob"
   spec.license      = { :type => "MIT", :file => "LICENSE" }
@@ -18,8 +18,9 @@ Pod::Spec.new do |spec|
   spec.platform     = :ios, "12.0"
   spec.swift_version = "5.0"
   spec.dependency 'GravityDockSDK', '>= 1.0.2'
-  spec.dependency 'SigmobAd-iOS', '5.1.4'
   spec.vendored_frameworks = "GravityDockSigmob.xcframework"
   spec.libraries = "c++"
   spec.requires_arc  = true
+  # Sigmob 官方要求 Other Linker Flags 增加 -ObjC，加载合并进静态库的 Category
+  spec.user_target_xcconfig = { 'OTHER_LDFLAGS' => '$(inherited) -ObjC' }
 end
