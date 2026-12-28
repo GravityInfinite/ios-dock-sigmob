@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |spec|
   spec.name         = "GravityDockSigmob"
-  spec.version      = "1.0.1"
+  spec.version      = "5.1.4.1"
   spec.summary      = "Sigmob（WindAd）广告变现 SDK 的 GravityDock 适配模块。"
   spec.homepage     = "https://github.com/GravityInfinite/ios-dock-sigmob"
   spec.license      = { :type => "MIT", :file => "LICENSE" }
